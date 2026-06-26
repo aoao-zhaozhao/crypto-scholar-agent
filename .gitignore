@@ -1,5 +1,38 @@
+# 密钥文件（不要提交到 Git）
+.env
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+dist/
+
+# LightRAG 本地存储
+data/
+crypto-scholar-agent/data/
+
+# 语料文件（太大，通过脚本下载）
+corpus/rfcs/*
+corpus/nist/*
+corpus/gmt/*
+corpus/papers/*
+corpus/processed/*
+crypto-scholar-agent/corpus/
+
+# 旧嵌套目录里保留的本地密钥/运行文件
+crypto-scholar-agent/.env
+
+# 保留目录结构
+!corpus/rfcs/.gitkeep
+!corpus/nist/.gitkeep
+!corpus/gmt/.gitkeep
+!corpus/papers/.gitkeep
+!corpus/processed/.gitkeep
+
+# IDE / local workspace
 .agents/
 .idea/
 .reasonix/
+.git.bak-*/
+.vscode/
 reasonix.toml
-

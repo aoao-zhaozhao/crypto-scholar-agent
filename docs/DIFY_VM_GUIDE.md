@@ -108,10 +108,10 @@ ip addr show | grep 'inet ' | grep -v 127.0.0.1
 1. Dify 首页 → 「创建应用」→ 选择「Agent」
 2. 应用设置 → 「导入 DSL」
 3. 上传这个文件:
-   crypto-scholar-agent/dify/crypto-scholar-workflow.yml
+   dify/crypto-scholar-workflow.yml
 
 4. Agent 设置 → 系统提示词 → 粘贴:
-   crypto-scholar-agent/dify/system_prompt.py 的内容
+   dify/system_prompt.py 的内容
 
 5. 保存 & 发布
 ```
@@ -122,7 +122,7 @@ ip addr show | grep 'inet ' | grep -v 127.0.0.1
 
 ```
 1. Dify 顶部 → 「知识库」→ 创建知识库
-2. 上传 crypto-scholar-agent/corpus/processed/ 下的 .md 文件
+2. 上传 corpus/processed/ 下的 .md 文件
 ```
 
 ### 方式 B：通过 Python API 自动上传
